@@ -1,6 +1,6 @@
 # Zed 简体中文汉化版 Wiki
 
-本仓是 [zed-industries/zed](https://github.com/zed-industries/zed) 的社区汉化分支，提供完整简体中文界面与三平台安装包。汉化只改界面文案与打包流程，编辑器核心功能与上游一致。
+本仓是 [zed-industries/zed](https://github.com/zed-industries/zed) 的社区汉化分支，提供完整简体中文界面与三平台安装包。改动以汉化与打包为主，另含少量 fork 侧缺陷修复与功能增强（如 fs watcher 健康检查、表格预览设置面板）；编辑器核心功能与上游保持一致，并定期合并上游 `main`。详细说明见仓库 [README](https://github.com/ReachForStar/zed-ZH_CN#readme)。
 
 ## 下载与安装
 
